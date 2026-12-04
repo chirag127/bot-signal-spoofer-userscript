@@ -13,8 +13,8 @@
 // @grant        CAT_registerMenuInput
 // @license      MIT
 // @homepageURL  https://github.com/chirag127/bot-signal-spoofer-userscript
-// @supportURL   https://github.com/chirag127/bot-signal-spoofer-userscript/issues
-// @updateURL    https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js
+// @supportURL  https://github.com/chirag127/bot-signal-spoofer-userscript/issues
+// @updateURL  https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js
 // @downloadURL  https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js
 // ==/UserScript==
 

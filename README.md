@@ -1,3 +1,5 @@
+> Maintained in [chirag127/bot-signal-spoofer-userscript](https://github.com/chirag127/bot-signal-spoofer-userscript). [Install](https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # bot-signal-spoofer
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)
